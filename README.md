@@ -1,2 +1,2 @@
-# estudos_.net_signalR
+# Estudos .NET SignalR
 Aplicação para estudos sobre SignalR
